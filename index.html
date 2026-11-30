@@ -253,8 +253,69 @@
   footer .contact-links{display:flex; gap:24px; justify-content:center; flex-wrap:wrap; font-family:'IBM Plex Mono',monospace; font-size:0.85rem; margin-top:14px;}
   footer .fine{margin-top:30px; color:var(--text-dim); font-size:0.78rem;}
 
+  /* ---------- Now line ---------- */
+  .now-line{margin-top:18px; font-family:'IBM Plex Mono',monospace; font-size:0.8rem; color:var(--text-dim); border-left:2px solid var(--copper); padding:4px 0 4px 12px; max-width:60ch;}
+  .now-line b{color:var(--copper); font-weight:500;}
+
+  /* ---------- Interactive section ---------- */
+  .play-intro{color:var(--text-dim); max-width:68ch; margin-top:14px;}
+  .play-card{margin-top:26px; background:var(--surface); border:1px solid var(--hairline); border-radius:8px; padding:24px 26px;}
+  .play-card h3{font-size:1.2rem;}
+  .play-card .sub{color:var(--text-dim); font-size:0.92rem; margin-top:8px; max-width:70ch;}
+  .play-card .disclaimer{font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--text-dim); margin-top:14px; opacity:0.8;}
+  .seg{display:inline-flex; border:1px solid var(--hairline); border-radius:5px; overflow:hidden; flex-wrap:wrap;}
+  .seg button{font-family:'IBM Plex Mono',monospace; font-size:0.78rem; background:transparent; color:var(--text-dim); border:none; padding:8px 14px; cursor:pointer; border-right:1px solid var(--hairline);}
+  .seg button:last-child{border-right:none;}
+  .seg button[aria-pressed="true"]{background:rgba(143,191,159,0.14); color:var(--patina);}
+  .ctrl-row{display:flex; flex-wrap:wrap; gap:18px 26px; margin-top:18px; align-items:center;}
+  .ctrl-row .lbl{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--copper); text-transform:uppercase; letter-spacing:0.06em; display:block; margin-bottom:6px;}
+  .cf-grid{display:grid; grid-template-columns:260px 1fr; gap:24px; margin-top:20px; align-items:start;}
+  .cf-grid > *{min-width:0;}
+  .cf-steps > *{min-width:0;} .cf-table{table-layout:fixed;} .cf-table th:first-child{width:34%;}
+  @media (max-width:760px){ .cf-grid{grid-template-columns:1fr;} .cf-graph{max-width:300px;} .play-card{padding:18px 16px;} .cf-table th, .cf-table td{padding:6px 4px;} }
+  .cf-graph svg{width:100%; height:auto; display:block;}
+  .cf-steps{display:grid; gap:10px;}
+  .cf-step{border:1px solid var(--hairline); border-radius:6px; padding:10px 14px; background:var(--surface-2);}
+  .cf-step .k{font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--copper); text-transform:uppercase; letter-spacing:0.06em;}
+  .cf-step .v{font-size:0.9rem; color:var(--text); margin-top:3px;}
+  .cf-table{width:100%; border-collapse:collapse; font-family:'IBM Plex Mono',monospace; font-size:0.8rem; margin-top:4px;}
+  .cf-table th, .cf-table td{padding:6px 8px; text-align:left; border-bottom:1px solid var(--hairline);}
+  .cf-table th{color:var(--text-dim); font-weight:400;}
+  .cf-table td.pos{color:var(--patina);} .cf-table td.neg{color:#e0847f;}
+  .cf-verdict{margin-top:6px; font-size:0.9rem; color:var(--text-dim); border-left:2px solid var(--patina); padding-left:10px;}
+  .soc-wrap svg{width:100%; height:auto; display:block; margin-top:16px;}
+  input[type=range].soc{width:100%; accent-color:var(--patina); margin-top:12px;}
+  .soc-readout{margin-top:12px; font-size:0.92rem; color:var(--text-dim); min-height:3.2em;}
+  .soc-readout b{color:var(--text); font-family:'IBM Plex Mono',monospace; font-weight:500;}
+
+  /* ---------- Clickable causal map ---------- */
+  .cmap g[data-node]{cursor:pointer; transition:opacity .25s;}
+  .cmap g[data-node]:focus{outline:none;}
+  .cmap g[data-node]:focus-visible > :first-child{stroke:var(--copper); stroke-width:2.6;}
+  .cmap .edge, .cmap .travel-dot{transition:opacity .25s;}
+  .cmap.tracing g[data-node].dim, .cmap.tracing .edge.dim, .cmap.tracing .travel-dot.dim, .cmap.tracing .edge-label.dim{opacity:0.12;}
+  .cmap.tracing g[data-node].sel > :first-child{stroke:var(--copper); stroke-width:2.8;}
+  .map-hint{font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--text-dim); margin-top:10px;}
+  .map-hint button{font:inherit; color:var(--patina); background:none; border:none; cursor:pointer; padding:0; margin-left:8px;}
+
+  /* ---------- Off the clock ---------- */
+  .otc-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:20px;}
+  @media (max-width:760px){ .otc-grid{grid-template-columns:1fr;} }
+  .fair-card{margin-top:24px; border:1px dashed var(--copper); border-radius:8px; padding:22px 24px; background:rgba(201,121,63,0.05);}
+  .fair-card q{display:block; font-family:'Fraunces',serif; font-size:1.2rem; line-height:1.45; color:var(--text); quotes:none; margin-top:10px;}
+  .fair-card .row{margin-top:14px; display:flex; gap:16px; flex-wrap:wrap; align-items:center; font-family:'IBM Plex Mono',monospace; font-size:0.78rem;}
+  .fair-card button{font:inherit; background:transparent; color:var(--patina); border:1px solid var(--patina); border-radius:4px; padding:6px 14px; cursor:pointer;}
+  .fair-card button:hover{background:rgba(143,191,159,0.1);}
+
+  /* ---------- Easter egg toast ---------- */
+  .toast{position:fixed; left:50%; bottom:28px; transform:translateX(-50%) translateY(20px); opacity:0; z-index:50;
+    background:var(--surface-2); border:1px solid var(--copper); color:var(--text); border-radius:6px; padding:10px 18px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.82rem; transition:opacity .35s, transform .35s; pointer-events:none;}
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(0);}
+
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
+    .toast{transition:none;}
   }
 </style>
 </head>
@@ -267,8 +328,10 @@
     <li><a href="#about">About</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#play">Play</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#skills">Skills</a></li>
+    <li><a href="#off-the-clock">Off the Clock</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -291,7 +354,9 @@
     </div>
     <div class="cta-row">
       <a class="cta-btn primary" href="#publications">View Publications</a>
+      <a class="cta-btn secondary" href="#play">Play with the research</a>
     </div>
+    <p class="now-line"><b>Now (Nov 2026):</b> if I&#8217;m not proofreading a manuscript, I&#8217;m running an experiment. If I&#8217;m doing neither, I&#8217;m eating. Lately the experiments involve teaching a team of AI agents at DRDO CAIR to agree on which documents are worth reading.</p>
   </div>
 </section>
 
@@ -424,6 +489,97 @@
       <div class="stack">YOLOv8n · Hailo-8 · ONNX · Raspberry Pi 5 · <a href="https://github.com/Amruthamsha/tamarind-rover" target="_blank" rel="noopener">code</a></div>
     </div>
 
+  </div>
+</section>
+
+
+<section id="play">
+  <span class="eyebrow">Play</span>
+  <h2 style="margin-top:10px; font-size:1.6rem;">Two findings you can poke at</h2>
+  <p class="play-intro">Small, hand-built toys that show the main idea behind two of my papers. The numbers are illustrative, not results from the papers.</p>
+
+  <div class="play-card" id="cf-toy">
+    <h3>What if the agent had traded differently?</h3>
+    <p class="sub">CER-SCM teaches a trading agent with counterfactual days: given what actually happened, what would have happened under an action it never took? Pick a day and an alternative action, then switch on market impact to see when a counterfactual actually adds new information.</p>
+
+    <div class="ctrl-row">
+      <div><span class="lbl">Observed day</span>
+        <div class="seg" id="cf-day">
+          <button type="button" data-i="0" aria-pressed="true">Rally</button>
+          <button type="button" data-i="1" aria-pressed="false">Sell-off</button>
+          <button type="button" data-i="2" aria-pressed="false">Quiet</button>
+        </div></div>
+      <div><span class="lbl">Counterfactual action</span>
+        <div class="seg" id="cf-act">
+          <button type="button" data-a="-1" aria-pressed="false">Sell</button>
+          <button type="button" data-a="0" aria-pressed="false">Hold</button>
+          <button type="button" data-a="1" aria-pressed="true">Buy</button>
+        </div></div>
+      <div><span class="lbl">Trader</span>
+        <div class="seg" id="cf-trader">
+          <button type="button" data-big="0" aria-pressed="true">Small (price-taker)</button>
+          <button type="button" data-big="1" aria-pressed="false">Large (moves price)</button>
+        </div></div>
+    </div>
+
+    <div class="cf-grid">
+      <div class="cf-graph">
+        <svg viewBox="0 0 260 200" role="img" aria-label="Causal graph of a trading day">
+          <defs><marker id="cf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8fbf9f"/></marker>
+          <marker id="cf-arr-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c9793f"/></marker></defs>
+          <line x1="58" y1="44" x2="112" y2="92" stroke="#8fbf9f" stroke-width="1.6" marker-end="url(#cf-arr)"/>
+          <line x1="152" y1="112" x2="196" y2="148" stroke="#8fbf9f" stroke-width="1.6" marker-end="url(#cf-arr)"/>
+          <line x1="58" y1="160" x2="182" y2="163" stroke="#8fbf9f" stroke-width="1.6" marker-end="url(#cf-arr)"/>
+          <line id="cf-impact-edge" x1="44" y1="146" x2="114" y2="114" stroke="#c9793f" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#cf-arr-c)" opacity="0"/>
+          <g font-family="IBM Plex Mono, monospace" font-size="11" text-anchor="middle">
+            <circle cx="38" cy="30" r="24" fill="#1b2a3d" stroke="#5b9bdc"/><text x="38" y="34" fill="#bcd6f5">Market</text>
+            <circle cx="132" cy="102" r="24" fill="#2a2010" stroke="#e0a83e"/><text x="132" y="106" fill="#f0d9a0">Return</text>
+            <circle id="cf-a-node" cx="36" cy="160" r="24" fill="#241c33" stroke="#a98fe0"/><text x="36" y="164" fill="#d9c9f5">Action</text>
+            <circle cx="214" cy="164" r="26" fill="#16241c" stroke="#5fbf8a"/><text x="214" y="168" fill="#a7e6c2">P&amp;L</text>
+          </g>
+          <text id="cf-graph-note" x="130" y="196" font-family="Inter, sans-serif" font-size="10" fill="#9aa3a3" text-anchor="middle">No path from Action to Return</text>
+        </svg>
+      </div>
+      <div class="cf-steps">
+        <div class="cf-step"><div class="k">1 · Abduction</div><div class="v" id="cf-s1"></div></div>
+        <div class="cf-step"><div class="k">2 · Action</div><div class="v" id="cf-s2"></div></div>
+        <div class="cf-step"><div class="k">3 · Prediction</div>
+          <table class="cf-table" aria-live="polite">
+            <thead><tr><th></th><th>Action</th><th>Return</th><th>P&amp;L</th></tr></thead>
+            <tbody>
+              <tr><th>Observed</th><td id="cf-oa"></td><td id="cf-or"></td><td id="cf-op"></td></tr>
+              <tr><th>Counterfactual</th><td id="cf-ca"></td><td id="cf-cr"></td><td id="cf-cp"></td></tr>
+            </tbody>
+          </table>
+          <p class="cf-verdict" id="cf-verdict"></p>
+        </div>
+      </div>
+    </div>
+    <p class="disclaimer">Toy model: return = market shock + impact × position; P&amp;L = position × return. Illustrative numbers only.</p>
+  </div>
+
+  <div class="play-card soc-wrap" id="soc-toy">
+    <h3>Where does the physics prior hold?</h3>
+    <p class="sub">My battery paper adds a physics-guided penalty that discourages predicting high state of charge on high-impedance inputs. Equivalent-circuit fits showed that prior holds only below about 50% state of charge, so it is applied as a soft regularizer rather than a hard rule. Drag the slider to see what that means.</p>
+    <svg viewBox="0 0 640 230" role="img" aria-label="Schematic of where the physics prior holds across state of charge">
+      <rect x="50" y="20" width="270" height="160" fill="rgba(143,191,159,0.08)"/>
+      <rect x="320" y="20" width="270" height="160" fill="url(#hatch)"/>
+      <defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="rgba(201,121,63,0.18)" stroke-width="3"/></pattern></defs>
+      <line x1="50" y1="180" x2="590" y2="180" stroke="#333b3d"/><line x1="50" y1="20" x2="50" y2="180" stroke="#333b3d"/>
+      <line x1="320" y1="20" x2="320" y2="180" stroke="#c9793f" stroke-dasharray="4 4"/>
+      <text x="185" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#8fbf9f">prior holds</text>
+      <text x="455" y="38" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#c9793f">prior unreliable</text>
+      <path id="soc-curve" fill="none" stroke="#e9e6dc" stroke-width="2"/>
+      <circle id="soc-dot" r="6" fill="#c9793f" stroke="#14181a" stroke-width="2"/>
+      <text x="320" y="222" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#9aa3a3">state of charge →</text>
+      <text x="56" y="198" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aa3a3">0%</text>
+      <text x="312" y="198" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aa3a3">50%</text>
+      <text x="566" y="198" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aa3a3">100%</text>
+      <text x="22" y="100" transform="rotate(-90 22 100)" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#9aa3a3">impedance</text>
+    </svg>
+    <input class="soc" id="soc-slider" type="range" min="0" max="100" value="25" aria-label="State of charge">
+    <p class="soc-readout" id="soc-readout" aria-live="polite"></p>
+    <p class="disclaimer">Schematic shape, not measured data.</p>
   </div>
 </section>
 
@@ -690,6 +846,43 @@
   </div>
 </section>
 
+
+<section id="off-the-clock">
+  <span class="eyebrow">Off the Clock</span>
+  <h2 style="margin-top:10px; font-size:1.6rem;">Beyond the research</h2>
+  <div class="otc-grid">
+    <div class="card">
+      <span class="eyebrow">Music</span>
+      <h3>Carnatic music</h3>
+      <p>I trained in Carnatic music and passed the Junior-level examination with first class.</p>
+    </div>
+    <div class="card">
+      <span class="eyebrow">Outreach</span>
+      <h3>Exposure, not ability</h3>
+      <p>With the IEEE NMIT Student Branch, I'm helping run a technology and career-exploration program for government school students near Bengaluru, because what keeps many of them from finishing school is a lack of exposure, not ability.</p>
+    </div>
+    <div class="card">
+      <span class="eyebrow">Food</span>
+      <h3>Will travel for Truffles</h3>
+      <p>I love Truffles, and their chicken steak with mushroom sauce is honestly to die for. The miso ramen at Aunty Fung&#8217;s is my comfort food, and nothing beats spicy chicken momos on a rainy day.</p>
+    </div>
+    <div class="card">
+      <span class="eyebrow">Writing</span>
+      <h3>Am I Being Fair?</h3>
+      <p>I wrote a nonfiction book about the question behind every decision that matters. <a href="https://www.amazon.in/Am-Being-Fair-Question-Decision-ebook/dp/B0FVWFMNMF" target="_blank" rel="noopener">Read it →</a></p>
+    </div>
+  </div>
+
+  <div class="fair-card">
+    <span class="eyebrow">A question to sit with</span>
+    <q id="fair-q"></q>
+    <div class="row">
+      <button type="button" id="fair-next">Another question</button>
+      <span style="color:var(--text-dim);">From <em>Am I Being Fair?</em>, <span id="fair-src"></span></span>
+    </div>
+  </div>
+</section>
+
 <section id="causal-map">
   <span class="eyebrow">Causal Map</span>
   <h2 style="margin-top:10px; font-size:1.6rem;">How it all connects</h2>
@@ -707,28 +900,37 @@
 <text x="768.0" y="46" text-anchor="middle" font-family="Fraunces, serif" font-size="30" font-weight="600" fill="#e9e6dc">Causal Graph of My CV</text>
 <text x="768.0" y="76" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-style="italic" fill="#9fb3ab">How skills, experiences and projects causally contribute to impact and future goals</text>
 <text x="42" y="118" font-family='IBM Plex Mono, monospace' font-size="13" font-weight="600" fill="#7fb2ec">FOUNDATIONS</text>
+<g data-node="f0" tabindex="0" role="button" aria-label="Trace causes and effects of Strong Academic Foundation">
 <rect class="node-box" x="40" y="138" width="235" height="110" rx="10" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.6"/>
 <text x="56" y="166" font-size="13.5" font-weight="700" fill="#bcd6f5" text-anchor="start" font-family="Inter, sans-serif">Strong Academic Foundation</text>
 <text x="56" y="188.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">BE AI & DS</text>
 <text x="56" y="204.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">CGPA: 9.73/10</text>
+</g>
+<g data-node="f1" tabindex="0" role="button" aria-label="Trace causes and effects of Technical Skills">
 <rect class="node-box" x="40" y="268" width="235" height="110" rx="10" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.6"/>
 <text x="56" y="296" font-size="13.5" font-weight="700" fill="#bcd6f5" text-anchor="start" font-family="Inter, sans-serif">Technical Skills</text>
 <text x="56" y="318.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Python, C/C++, SQL,</text>
 <text x="56" y="334.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">ML/DL Libraries,</text>
 <text x="56" y="351.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">PyTorch, TensorFlow,</text>
 <text x="56" y="367.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Scikit-learn, etc.</text>
+</g>
+<g data-node="f2" tabindex="0" role="button" aria-label="Trace causes and effects of Domain Knowledge">
 <rect class="node-box" x="40" y="398" width="235" height="110" rx="10" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.6"/>
 <text x="56" y="426" font-size="13.5" font-weight="700" fill="#bcd6f5" text-anchor="start" font-family="Inter, sans-serif">Domain Knowledge</text>
 <text x="56" y="448.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">ML, Optimization,</text>
 <text x="56" y="464.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Robotics, Edge AI,</text>
 <text x="56" y="481.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Electrochemistry,</text>
 <text x="56" y="497.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Financial RL</text>
+</g>
+<g data-node="f3" tabindex="0" role="button" aria-label="Trace causes and effects of Tools and Platforms">
 <rect class="node-box" x="40" y="528" width="235" height="110" rx="10" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.6"/>
 <text x="56" y="556" font-size="13.5" font-weight="700" fill="#bcd6f5" text-anchor="start" font-family="Inter, sans-serif">Tools & Platforms</text>
 <text x="56" y="578.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">GitHub, Docker,</text>
 <text x="56" y="594.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">ONNX, Neo4j,</text>
 <text x="56" y="611.0" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Jupyter, VS Code,</text>
 <text x="56" y="627.5" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">LaTeX, Colab, etc.</text>
+</g>
+<g data-node="cap" tabindex="0" role="button" aria-label="Trace causes and effects of Technical and Analytical Capability">
 <circle class="node-circle pulse-a" cx="390" cy="490" r="96" fill="#241c33" stroke="#a98fe0" stroke-width="2"/>
 <text x="390" y="474" font-size="15" font-weight="700" fill="#d9c9f5" text-anchor="middle" font-family="Inter, sans-serif">Strong Technical</text>
 <text x="390" y="493" font-size="15" font-weight="700" fill="#d9c9f5" text-anchor="middle" font-family="Inter, sans-serif">& Analytical</text>
@@ -736,33 +938,41 @@
 <text x="390" y="524" font-size="11" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">Build, analyze and</text>
 <text x="390" y="539" font-size="11" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">optimize complex</text>
 <text x="390" y="554" font-size="11" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">systems and models</text>
-<path id="edge-found-0" class="edge edge-blue" d="M275,193.0 C315,193.0 268.4,386.05 308.4,386.05" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
+</g>
+<path id="edge-found-0" data-from="f0" data-to="cap" class="edge edge-blue" d="M275,193.0 C315,193.0 268.4,386.05 308.4,386.05" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
 <circle r="3" fill="#bcd6f5" class="travel-dot"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#edge-found-0"/></animateMotion></circle>
-<path id="edge-found-1" class="edge edge-blue" d="M275,323.0 C315,323.0 268.4,431.55 308.4,431.55" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
+<path id="edge-found-1" data-from="f1" data-to="cap" class="edge edge-blue" d="M275,323.0 C315,323.0 268.4,431.55 308.4,431.55" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
 <circle r="3" fill="#bcd6f5" class="travel-dot"><animateMotion dur="2.5s" repeatCount="indefinite"><mpath href="#edge-found-1"/></animateMotion></circle>
-<path id="edge-found-2" class="edge edge-blue" d="M275,453.0 C315,453.0 268.4,477.05 308.4,477.05" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
+<path id="edge-found-2" data-from="f2" data-to="cap" class="edge edge-blue" d="M275,453.0 C315,453.0 268.4,477.05 308.4,477.05" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
 <circle r="3" fill="#bcd6f5" class="travel-dot"><animateMotion dur="2.8000000000000003s" repeatCount="indefinite"><mpath href="#edge-found-2"/></animateMotion></circle>
-<path id="edge-found-3" class="edge edge-blue" d="M275,583.0 C315,583.0 268.4,522.55 308.4,522.55" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
+<path id="edge-found-3" data-from="f3" data-to="cap" class="edge edge-blue" d="M275,583.0 C315,583.0 268.4,522.55 308.4,522.55" fill="none" stroke="#5b9bdc" stroke-width="2" marker-end="url(#cm-arrow-blue)"/>
 <circle r="3" fill="#bcd6f5" class="travel-dot"><animateMotion dur="3.1s" repeatCount="indefinite"><mpath href="#edge-found-3"/></animateMotion></circle>
 <text x="700" y="118" font-family='IBM Plex Mono, monospace' font-size="13" font-weight="600" fill="#7dd9a0" text-anchor="middle">EXPERIENCE</text>
+<g data-node="e0" tabindex="0" role="button" aria-label="Trace causes and effects of DRDO CAIR">
 <rect class="node-box" x="400" y="138" width="200" height="118" rx="10" fill="#16241c" stroke="#5fbf8a" stroke-width="1.6"/>
 <text x="500.0" y="162" font-size="13.5" font-weight="700" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">DRDO CAIR</text>
 <text x="500.0" y="178" font-size="11.5" font-weight="600" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">Research Intern</text>
 <text x="500.0" y="196" font-size="10.5" font-weight="500" fill="#8fbf9f" text-anchor="middle" font-family="Inter, sans-serif">07/2026 – Present</text>
 <text x="500.0" y="218" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">AI & Robotics</text>
 <text x="500.0" y="233" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">(R&D Exposure)</text>
+</g>
+<g data-node="e1" tabindex="0" role="button" aria-label="Trace causes and effects of Latavya Technologies">
 <rect class="node-box" x="618" y="138" width="200" height="118" rx="10" fill="#16241c" stroke="#5fbf8a" stroke-width="1.6"/>
 <text x="718.0" y="162" font-size="13.5" font-weight="700" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">Latavya Technologies</text>
 <text x="718.0" y="178" font-size="11.5" font-weight="600" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">Project Intern</text>
 <text x="718.0" y="196" font-size="10.5" font-weight="500" fill="#8fbf9f" text-anchor="middle" font-family="Inter, sans-serif">11/2025 – 04/2026</text>
 <text x="718.0" y="218" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">Optimization, Real-time</text>
 <text x="718.0" y="233" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">Systems, Deployment</text>
+</g>
+<g data-node="e2" tabindex="0" role="button" aria-label="Trace causes and effects of CeNS Research">
 <rect class="node-box" x="836" y="138" width="200" height="118" rx="10" fill="#16241c" stroke="#5fbf8a" stroke-width="1.6"/>
 <text x="936.0" y="162" font-size="13.5" font-weight="700" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">CeNS Research</text>
 <text x="936.0" y="178" font-size="11.5" font-weight="600" fill="#a7e6c2" text-anchor="middle" font-family="Inter, sans-serif">ROIS Research Student</text>
 <text x="936.0" y="196" font-size="10.5" font-weight="500" fill="#8fbf9f" text-anchor="middle" font-family="Inter, sans-serif">08/2024 – 10/2024</text>
 <text x="936.0" y="218" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">ML on Electrochemical</text>
 <text x="936.0" y="233" font-size="10.8" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">Data, R² = 0.94</text>
+</g>
+<g data-node="proj" tabindex="0" role="button" aria-label="Trace causes and effects of Projects">
 <rect class="node-box" x="560" y="380" width="420" height="400" rx="12" fill="#2a2010" stroke="#e0a83e" stroke-width="1.6"/>
 <text x="578" y="406" font-family='IBM Plex Mono, monospace' font-size="12.5" font-weight="600" fill="#f3c96b">PROJECTS (Application of Skills)</text>
 <rect class="node-box" x="574" y="424" width="392" height="76" rx="8" fill="#332711" stroke="#caa053" stroke-width="1.2"/>
@@ -781,15 +991,17 @@
 <text x="590" y="704" font-size="12.3" font-weight="700" fill="#f0d9a0" text-anchor="start" font-family="Inter, sans-serif">SE Placement for Facial Emotion Recognition</text>
 <text x="590" y="722" font-size="10.8" fill="#d3c3a0" font-family="Inter, sans-serif">Published in Array (Elsevier)</text>
 <text x="590" y="737" font-size="10.8" fill="#d3c3a0" font-family="Inter, sans-serif">Beat matched control on FER2013 (p = 0.038)</text>
-<path id="edge-exp-0" class="edge edge-green" d="M500.0,256 C500.0,286 500.0,350 500.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
+</g>
+<path id="edge-exp-0" data-from="e0" data-to="proj" class="edge edge-green" d="M500.0,256 C500.0,286 500.0,350 500.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
 <circle r="3" fill="#a7e6c2" class="travel-dot"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#edge-exp-0"/></animateMotion></circle>
-<path id="edge-exp-1" class="edge edge-green" d="M718.0,256 C718.0,286 718.0,350 718.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
+<path id="edge-exp-1" data-from="e1" data-to="proj" class="edge edge-green" d="M718.0,256 C718.0,286 718.0,350 718.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
 <circle r="3" fill="#a7e6c2" class="travel-dot"><animateMotion dur="2.05s" repeatCount="indefinite"><mpath href="#edge-exp-1"/></animateMotion></circle>
-<path id="edge-exp-2" class="edge edge-green" d="M936.0,256 C936.0,286 936.0,350 936.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
+<path id="edge-exp-2" data-from="e2" data-to="proj" class="edge edge-green" d="M936.0,256 C936.0,286 936.0,350 936.0,380" fill="none" stroke="#5fbf8a" stroke-width="2" marker-end="url(#cm-arrow-green)"/>
 <circle r="3" fill="#a7e6c2" class="travel-dot"><animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#edge-exp-2"/></animateMotion></circle>
-<text x="758.0" y="366" font-size="11" font-style="italic" fill="#7dd9a0" text-anchor="middle" font-family="Inter, sans-serif">Provides real-world problem exposure</text>
-<path id="edge-cap-proj" class="edge edge-purple" d="M486,490 L554,490" fill="none" stroke="#a98fe0" stroke-width="2.2" marker-end="url(#cm-arrow-purple)"/>
+<text class="edge-label" x="758.0" y="366" font-size="11" font-style="italic" fill="#7dd9a0" text-anchor="middle" font-family="Inter, sans-serif">Provides real-world problem exposure</text>
+<path id="edge-cap-proj" data-from="cap" data-to="proj" class="edge edge-purple" d="M486,490 L554,490" fill="none" stroke="#a98fe0" stroke-width="2.2" marker-end="url(#cm-arrow-purple)"/>
 <circle r="3.2" fill="#d9c9f5" class="travel-dot"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#edge-cap-proj"/></animateMotion></circle>
+<g data-node="impact" tabindex="0" role="button" aria-label="Trace causes and effects of Measurable Impact">
 <circle class="node-circle pulse-b" cx="1180" cy="490" r="105" fill="#331616" stroke="#e0847f" stroke-width="2"/>
 <text x="1180" y="438" font-size="12" font-style="italic" fill="#e0847f" text-anchor="middle" font-family="Inter, sans-serif">Leads to:</text>
 <text x="1180" y="464" font-size="15.5" font-weight="700" fill="#f5c9c7" text-anchor="middle" font-family="Inter, sans-serif">Measurable Impact</text>
@@ -800,8 +1012,10 @@
 <text x="1092" y="548.5" font-size="10.6" fill="#e0c2c0" font-family="Inter, sans-serif">• R² = 0.94 (CeNS models)</text>
 <text x="1092" y="564.0" font-size="10.6" fill="#e0c2c0" font-family="Inter, sans-serif">• Funded Project (₹70,000)</text>
 <text x="1092" y="579.5" font-size="10.6" fill="#e0c2c0" font-family="Inter, sans-serif">• +42.1% return (CER-SCM)</text>
-<path id="edge-proj-impact" class="edge edge-red" d="M980,580.0 L1069,490" fill="none" stroke="#e0847f" stroke-width="2.4" marker-end="url(#cm-arrow-red)"/>
+</g>
+<path id="edge-proj-impact" data-from="proj" data-to="impact" class="edge edge-red" d="M980,580.0 L1069,490" fill="none" stroke="#e0847f" stroke-width="2.4" marker-end="url(#cm-arrow-red)"/>
 <circle r="3.4" fill="#f5c9c7" class="travel-dot"><animateMotion dur="1.7s" repeatCount="indefinite"><mpath href="#edge-proj-impact"/></animateMotion></circle>
+<g data-node="goals" tabindex="0" role="button" aria-label="Trace causes and effects of Long-term Goals">
 <rect class="node-box" x="1345" y="400" width="155" height="195" rx="10" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.6"/>
 <text x="1422.5" y="428" font-size="13.5" font-weight="700" fill="#bcd6f5" text-anchor="middle" font-family="Inter, sans-serif">Long-term Goals</text>
 <text x="1422.5" y="448.0" font-size="10.3" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">Doctoral research</text>
@@ -813,17 +1027,21 @@
 <text x="1422.5" y="529.0" font-size="10.3" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">in high-stakes</text>
 <text x="1422.5" y="542.5" font-size="10.3" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">domains such as</text>
 <text x="1422.5" y="556.0" font-size="10.3" fill="#c7cfd6" text-anchor="middle" font-family="Inter, sans-serif">finance.</text>
-<path id="edge-impact-goals" class="edge edge-red" d="M1285,490 L1339,497.5" fill="none" stroke="#e0847f" stroke-width="2.2" marker-end="url(#cm-arrow-red)"/>
+</g>
+<path id="edge-impact-goals" data-from="impact" data-to="goals" class="edge edge-red" d="M1285,490 L1339,497.5" fill="none" stroke="#e0847f" stroke-width="2.2" marker-end="url(#cm-arrow-red)"/>
 <circle r="3.2" fill="#f5c9c7" class="travel-dot"><animateMotion dur="1.5s" repeatCount="indefinite"><mpath href="#edge-impact-goals"/></animateMotion></circle>
+<g data-node="pubs" tabindex="0" role="button" aria-label="Trace causes and effects of Publications">
 <rect class="node-box" x="1000" y="760" width="335" height="130" rx="10" fill="#241c33" stroke="#a98fe0" stroke-width="1.6"/>
 <text x="1167.5" y="786" font-size="13" font-weight="700" fill="#d9c9f5" text-anchor="middle" font-family="Inter, sans-serif">Publications & Authorship</text>
 <text x="1020" y="812" font-size="11" fill="#cbb9ea" font-family="Inter, sans-serif">• Author of the book: “Am I Being Fair?”</text>
 <text x="1020" y="832" font-size="11" fill="#cbb9ea" font-family="Inter, sans-serif">• Array, Frontiers, Elsevier, De Gruyter</text>
 <text x="1020" y="852" font-size="11" fill="#cbb9ea" font-family="Inter, sans-serif">• Causal RL paper under review at IEEE TAI</text>
-<path id="edge-pub-impact" class="edge edge-purple" d="M1167.5,760 C1167.5,720 1170,635 1170,599" fill="none" stroke="#a98fe0" stroke-width="2" marker-end="url(#cm-arrow-purple)"/>
+</g>
+<path id="edge-pub-impact" data-from="pubs" data-to="impact" class="edge edge-purple" d="M1167.5,760 C1167.5,720 1170,635 1170,599" fill="none" stroke="#a98fe0" stroke-width="2" marker-end="url(#cm-arrow-purple)"/>
 <circle r="3" fill="#d9c9f5" class="travel-dot"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#edge-pub-impact"/></animateMotion></circle>
-<text x="1237.5" y="714" font-size="10.5" font-style="italic" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">Reinforces credibility</text>
-<text x="1237.5" y="728" font-size="10.5" font-style="italic" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">&amp; thought leadership</text>
+<text class="edge-label" x="1237.5" y="714" font-size="10.5" font-style="italic" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">Reinforces credibility</text>
+<text class="edge-label" x="1237.5" y="728" font-size="10.5" font-style="italic" fill="#c9b9ea" text-anchor="middle" font-family="Inter, sans-serif">&amp; thought leadership</text>
+<g data-node="ctx" tabindex="0" role="button" aria-label="Trace causes and effects of Enabling Context">
 <rect class="node-box-dashed" x="300" y="890" width="650" height="120" rx="10" fill="#20272a" stroke="#7a7f7f" stroke-width="1.4"/>
 <text x="625.0" y="914" font-size="12.5" font-weight="700" fill="#b9c0c0" text-anchor="middle" font-family='IBM Plex Mono, monospace'>ENABLING CONTEXT</text>
 <text x="365.0" y="942.0" font-size="10.5" fill="#a9b0b0" text-anchor="middle" font-family="Inter, sans-serif">Curiosity &</text>
@@ -837,8 +1055,9 @@
 <text x="755.0" y="955.5" font-size="10.5" fill="#a9b0b0" text-anchor="middle" font-family="Inter, sans-serif">Learning</text>
 <text x="885.0" y="942.0" font-size="10.5" fill="#a9b0b0" text-anchor="middle" font-family="Inter, sans-serif">Impact</text>
 <text x="885.0" y="955.5" font-size="10.5" fill="#a9b0b0" text-anchor="middle" font-family="Inter, sans-serif">Driven</text>
-<path class="edge edge-gray dashed" d="M390,890 L390,590" fill="none" stroke="#8a8f8f" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#cm-arrow-gray)"/>
-<path class="edge edge-gray dashed" d="M830,890 L770.0,784" fill="none" stroke="#8a8f8f" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#cm-arrow-gray)"/>
+</g>
+<path data-from="ctx" data-to="cap" class="edge edge-gray dashed" d="M390,890 L390,590" fill="none" stroke="#8a8f8f" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#cm-arrow-gray)"/>
+<path data-from="ctx" data-to="proj" class="edge edge-gray dashed" d="M830,890 L770.0,784" fill="none" stroke="#8a8f8f" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#cm-arrow-gray)"/>
 <text x="40" y="800" font-size="12.5" font-weight="700" fill="#e9e6dc" font-family='IBM Plex Mono, monospace'>LEGEND</text>
 <rect x="40" y="809" width="16" height="16" rx="3" fill="#1b2a3d" stroke="#5b9bdc" stroke-width="1.4"/>
 <text x="64" y="821" font-size="11.5" fill="#c7cfd6" font-family="Inter, sans-serif">Foundations</text>
@@ -866,6 +1085,7 @@
 <text x="1026" y="1003" font-size="11" fill="#a9b0b0" font-family="Inter, sans-serif">Publications and context reinforce the impact and journey.</text>
 </svg>
   </div>
+  <p class="map-hint" id="map-hint">Click any node to trace what caused it and what it leads to.<button type="button" id="map-reset" hidden>Reset</button></p>
 </section>
 
 <footer id="contact">
@@ -879,6 +1099,8 @@
   </div>
   <p class="fine">Amruthamsha P Raju · Bengaluru, India</p>
 </footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 /* Wandering neural sphere: a 3D ball of connected neurons that rotates,
@@ -1038,6 +1260,12 @@
     }
   }
 
+  window.__sphereBurst = function(){
+    pts.forEach(p=>{ p.fire = 1; });
+    for(let k=0;k<40;k++) spawnSignal();
+    if(reduceMotion) draw(performance.now());
+  };
+
   let last = performance.now(), raf = null;
   function loop(now){
     const dt = Math.min(50, now-last); last = now;
@@ -1055,6 +1283,140 @@
     document.addEventListener('visibilitychange', ()=> document.hidden ? stop() : start());
     start();
   }
+})();
+</script>
+
+<script>
+/* ---------- 1. Counterfactual toy (CER-SCM) ---------- */
+(function(){
+  const days = [
+    {name:'Rally',    obsA:0,  ret:1.20},
+    {name:'Sell-off', obsA:1,  ret:-1.50},
+    {name:'Quiet',    obsA:-1, ret:0.20}
+  ];
+  const IMPACT = 0.40;           // % price move per unit of position, for the large trader
+  const actName = a => a===1?'Buy':a===-1?'Sell':'Hold';
+  const pct = v => (v>0?'+':'')+v.toFixed(2)+'%';
+  let di = 0, ca = 1, big = 0;
+  const $ = id => document.getElementById(id);
+  function pick(group, attr, val){
+    group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset[attr]===String(val))));
+  }
+  function setCell(el, v, isPct){ el.textContent = isPct ? pct(v) : v; el.className = isPct ? (v>0?'pos':v<0?'neg':'') : ''; }
+  function render(){
+    const d = days[di], beta = big ? IMPACT : 0;
+    const u = d.ret - beta*d.obsA;                 // abduction: infer the market shock
+    const rcf = u + beta*ca;                       // prediction under the new action
+    const pObs = d.obsA*d.ret, pCf = ca*rcf;
+    $('cf-s1').textContent = `Observed: ${actName(d.obsA)}, return ${pct(d.ret)}. Infer the hidden market shock: ${pct(u)}` + (!big ? ' (a small trader has no effect on price).' : d.obsA===0 ? ' (the agent held, so its own trade did not move the price).' : ` (the agent's own trade explained ${pct(beta*d.obsA)} of the move).`);
+    $('cf-s2').textContent = `Intervene: do(Action = ${actName(ca)}), keeping that same market shock.`;
+    $('cf-oa').textContent = actName(d.obsA); setCell($('cf-or'), d.ret, true); setCell($('cf-op'), pObs, true);
+    $('cf-ca').textContent = actName(ca);     setCell($('cf-cr'), rcf, true);  setCell($('cf-cp'), pCf, true);
+    let v;
+    if (ca === d.obsA) v = 'Same action as observed, so the counterfactual is just the observed day.';
+    else if (!big) v = 'The return does not change. The action node has no path into the price, so the counterfactual only relabels the observed day with a different position. This is what my paper found in almost every learned graph.';
+    else v = `Now the day itself changes: the return moves by ${pct(rcf-d.ret)} because the trade moves the price. Here a counterfactual carries information the observed day could not.`;
+    $('cf-verdict').textContent = v;
+    $('cf-impact-edge').setAttribute('opacity', big ? '1' : '0');
+    $('cf-graph-note').textContent = big ? 'Action now moves the Return' : 'No path from Action to Return';
+  }
+  $('cf-day').addEventListener('click', e=>{ const b=e.target.closest('button'); if(!b) return; di=+b.dataset.i; pick($('cf-day'),'i',di); render(); });
+  $('cf-act').addEventListener('click', e=>{ const b=e.target.closest('button'); if(!b) return; ca=+b.dataset.a; pick($('cf-act'),'a',ca); render(); });
+  $('cf-trader').addEventListener('click', e=>{ const b=e.target.closest('button'); if(!b) return; big=+b.dataset.big; pick($('cf-trader'),'big',big); render(); });
+  render();
+})();
+
+/* ---------- 2. Physics prior slider ---------- */
+(function(){
+  const X0=50, X1=590, Y0=20, Y1=180;
+  // schematic impedance: falls steadily below 50% SoC, flattens with wobble above
+  const f = s => s<=50 ? 0.92 - 0.011*s : 0.37 + 0.03*Math.sin((s-50)*0.21) - 0.012*Math.sin((s-50)*0.55);
+  const px = s => X0 + (X1-X0)*s/100, py = v => Y1 - (Y1-Y0)*v;
+  let d=''; for(let s=0;s<=100;s+=1) d += (s?'L':'M')+px(s).toFixed(1)+','+py(f(s)).toFixed(1);
+  const curve = document.getElementById('soc-curve'); curve.setAttribute('d', d);
+  const dot = document.getElementById('soc-dot'), out = document.getElementById('soc-readout'), sl = document.getElementById('soc-slider');
+  function render(){
+    const s = +sl.value;
+    dot.setAttribute('cx', px(s)); dot.setAttribute('cy', py(f(s)));
+    out.innerHTML = s < 50
+      ? `<b>${s}% SoC:</b> the prior agrees with the measurements here. High impedance goes with low charge, so the penalty nudges the network toward physically consistent predictions.`
+      : `<b>${s}% SoC:</b> the equivalent-circuit fits say the prior stops holding here. Because it is a soft regularizer, the data can outweigh it instead of being forced into a wrong answer.`;
+  }
+  sl.addEventListener('input', render); render();
+})();
+
+/* ---------- 3. Clickable causal map ---------- */
+(function(){
+  const svg = document.querySelector('svg.cmap'); if(!svg) return;
+  const edges = [...svg.querySelectorAll('[data-from]')];
+  const groups = [...svg.querySelectorAll('g[data-node]')];
+  const dots = [...svg.querySelectorAll('.travel-dot')];
+  const labels = [...svg.querySelectorAll('.edge-label')];
+  const hint = document.getElementById('map-hint'), reset = document.getElementById('map-reset');
+  const out = {}, inn = {};
+  edges.forEach(e=>{ (out[e.dataset.from] ||= []).push(e.dataset.to); (inn[e.dataset.to] ||= []).push(e.dataset.from); });
+  const walk = (start, adj) => { const seen = new Set([start]), st=[start]; while(st.length){ const n=st.pop(); (adj[n]||[]).forEach(m=>{ if(!seen.has(m)){ seen.add(m); st.push(m); } }); } return seen; };
+  let current = null;
+  function clear(){ current=null; svg.classList.remove('tracing'); svg.querySelectorAll('.dim,.sel').forEach(el=>el.classList.remove('dim','sel')); reset.hidden=true; hint.firstChild.textContent='Click any node to trace what caused it and what it leads to.'; }
+  function trace(id){
+    if(current===id){ clear(); return; }
+    current=id;
+    const up = walk(id, inn), down = walk(id, out), keep = new Set([...up, ...down]);
+    svg.classList.add('tracing');
+    groups.forEach(g=>{ g.classList.toggle('dim', !keep.has(g.dataset.node)); g.classList.toggle('sel', g.dataset.node===id); });
+    const live = e => (up.has(e.dataset.from) && up.has(e.dataset.to)) || (down.has(e.dataset.from) && down.has(e.dataset.to));
+    edges.forEach(e=> e.classList.toggle('dim', !live(e)));
+    dots.forEach(c=>{ const m=c.querySelector('mpath'); const e=m && svg.querySelector(m.getAttribute('href')); c.classList.toggle('dim', !e || e.classList.contains('dim')); });
+    labels.forEach(l=> l.classList.add('dim'));
+    const g = groups.find(g=>g.dataset.node===id);
+    hint.firstChild.textContent = (g ? g.getAttribute('aria-label').replace('Trace causes and effects of ','') : '') + ': highlighted nodes are its causes and effects.';
+    reset.hidden=false;
+  }
+  groups.forEach(g=>{
+    g.addEventListener('click', ev=>{ ev.stopPropagation(); trace(g.dataset.node); });
+    g.addEventListener('keydown', ev=>{ if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); trace(g.dataset.node); } });
+  });
+  svg.addEventListener('click', clear);
+  reset.addEventListener('click', clear);
+})();
+
+/* ---------- 4. A question to sit with ---------- */
+(function(){
+  const qs = [
+    ['When was the last time I benefited from someone else\u2019s silence or inattention?', 'Chapter One: The Question We Rarely Ask'],
+    ['Have I ever stayed silent because clarity would reduce my advantage?', 'Chapter Two: The Small Advantage Problem'],
+    ['Would I want to compete against a version of myself, applying exactly the methods I use?', 'Chapter Three: Fairness in Competition'],
+    ['Have I ever defended behavior privately that I would criticize publicly if someone outside my circle had done it?', 'Chapter Four: Loyalty, Bias, and Blind Spots'],
+    ['Am I sacrificing from genuine care, or from fear of losing approval?', 'Chapter Five: Self-Sacrifice or Self-Betrayal?'],
+    ['Do I feel proud of my work ethic, or trapped by it?', 'Chapter Six: Ambition and Self-Exploitation'],
+    ['Would I speak to someone I care about the way I speak to myself internally when things go wrong?', 'Chapter Seven: The Fairness of Forgiveness'],
+    ['If roles were completely reversed, would I accept the outcome I am currently producing as fair?', 'Chapter Eight: When Fairness Conflicts'],
+    ['If this decision became publicly known, could I explain and defend it calmly and accurately?', 'Chapter Nine: Building a Personal Code'],
+    ['What kind of person am I repeatedly becoming, in the unwitnessed decisions?', 'Chapter Ten: Becoming Someone You Can Respect']
+  ];
+  const el = document.getElementById('fair-q'), btn = document.getElementById('fair-next');
+  if(!el) return;
+  let i = Math.floor(Math.random()*qs.length);
+  const src = document.getElementById('fair-src');
+  const show = () => { el.textContent = qs[i][0]; src.textContent = qs[i][1]; };
+  btn.addEventListener('click', ()=>{ i = (i + 1 + Math.floor(Math.random()*(qs.length-1))) % qs.length; show(); });
+  show();
+})();
+
+/* ---------- 7. Easter eggs ---------- */
+(function(){
+  console.log('%cHello, curious reader.', 'font:600 16px Georgia,serif;color:#c9793f');
+  console.log('%cIf you opened the console on a personal site, we would probably get along.\nTry typing "fair" anywhere on the page.\nOr just write to me: amruthamsha28@gmail.com', 'font:12px monospace;color:#8fbf9f');
+  const toast = document.getElementById('toast');
+  let buf = '', timer = null;
+  function say(msg){ toast.textContent = msg; toast.classList.add('show'); clearTimeout(timer); timer = setTimeout(()=>toast.classList.remove('show'), 3200); }
+  document.addEventListener('keydown', e=>{
+    const t = e.target; if(t && (t.tagName==='INPUT' || t.tagName==='TEXTAREA' || t.isContentEditable)) return;
+    if(e.key.length!==1) return;
+    buf = (buf + e.key.toLowerCase()).slice(-12);
+    if(buf.endsWith('fair')){ buf=''; window.__sphereBurst && window.__sphereBurst(); say('Am I being fair? Every neuron just asked itself.'); }
+    else if(buf.endsWith('causal')){ buf=''; window.__sphereBurst && window.__sphereBurst(); say('Correlation walked in. Causation asked it to leave.'); }
+  });
 })();
 </script>
 </body>
